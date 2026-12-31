@@ -480,7 +480,7 @@ const friends = {
   "Høyvind": "Lengst, kjekkest og best hår. Når du en sjelden gang slippes løs på markedet jobbes det knallhardt fra alle parter.",
   "Brennlinbrødra": "Sist inn og sist ut. Du skal ha verdi for inngangspenga når du kommer to timer for sent på vært vors.",
   "Pokemagnus": "Du sørger for at det er nok pokekort til alle. Aura seeker og Demon Hunters kommer først til deg",
-  "Tassen": "Skal du være skalla og utrent gjelder det å penger og svær kuk. Du har ingen av delene.",
+  "Tassen": "Skal du være skalla og utrent gjelder det å ha penger og svær kuk. Du har ingen av delene.",
 };
 
 const questions = [
