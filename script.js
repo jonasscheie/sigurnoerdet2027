@@ -485,9 +485,9 @@ const friends = {
 
 const questions = [
   {
-    prompt: "Du kjeder deg i jula og vil lage no sprell.” Du...",
+    prompt: "Du kjeder deg i jula og vil lage no sprell. Du...",
     answers: [
-      { label: "har familie, dame og leilighet i byen. Null stress", person: "Høyvind" },
+      { label: "har familie, dame og leilighet i Hamar. Null stress", person: "Høyvind" },
       { label: "Ser Endgame 4, Infinity ultrawar og Captain Doomsday på repeat", person: "Amøn" },
       { label: "Sitter hele dagen og lager nettside, før det blir vors med GAS sin sprit", person: "Tassen" },
     ],
