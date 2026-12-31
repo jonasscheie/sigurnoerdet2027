@@ -192,11 +192,179 @@ Jeg vil spille med sankt Peter når jeg dør
 Jeg vil spille med sankt Peter når jeg dør
 Og hvis jeg spiller som jeg pleier, kan jeg loppen for en bayer
 Jeg vil spille med sankt Peter når jeg dør` },
-  { title: "Himmelseng", lyrics: "" },
-  { title: "Guttær", lyrics: "" },
-  { title: "Full i dag", lyrics: "" },
-  { title: "Etter ein rangel", lyrics: "" },
-  { title: "Norges Skaal", lyrics: "" },
+  { title: "Himmelseng", lyrics:  `Jeg ønsker meg en himmelseng
+en himmelseng med speil i,
+så jeg kan ligge og speile meg
+og se hvor jeg er deilig.
+
+Refreng: Hey lå li lå li lå
+li lå li lå li låa,
+hey lå li lå li lå
+li lå li lå li låa!
+
+jeg møtte på en homofil
+han ville ta meg bakfra
+men jeg tok å lurte han
+jeg snudde meg og gapa
+
+Refreng
+
+jeg møtte på en lommemann
+han hadde no’ i lomma
+det var ikke sukkertøy
+jeg klemte til, det skumma
+
+Refreng
+
+Jeg drakk min egen sæd i går
+og havna på klinikken.
+Doktor’n sa “det va’kke bra”
+og amputerte pikken.
+
+Refreng
+
+Jeg møtte en gang en gammel man
+som sa han tilbød Allah.
+Jeg fortalte mannen fort
+at guden hans var jalla.
+
+Refreng
+
+Jeg kjøpte et lite hijab-barn,
+jeg trodde vi skulle vies,
+men det var visstnok ikke lov
+så jeg solgte henne til IS.
+
+Refreng
+
+jeg trenger ingen himmelseng
+en himmelseng med speil i
+jeg trenger ikke speile meg
+jeg vet hvor jeg er deilig`},
+  { title: "Guttær", lyrics: `Jeg er bare en pilgrim på denne veien
+Guttær
+Jeg er bare en pilgrim på denne veien
+Guttær
+Jeg er bare en pilgrim på denne veien
+Guttær
+Og den har aldri vært mitt hjem
+For denne veien har vært full av høl og humper
+Guttær
+Veien har vært full av høl og humper
+Guttær
+Veien har vært full av høl og humper
+Guttær
+Men troen var en trofast følgesvenn
+Så kan vi møtes rundt bålet om kvelden
+Og dele sanger
+Varme ord
+Og eventyr
+Jeg er bare en pilgrim på denne veien
+Guttær
+Og den har aldri vært mitt hjem
+Så ikke gråt en tåre mer for meg
+Guttær
+Ikke gråt en tåre mer for meg
+Guttær
+Ikke gråt en tåre mer for meg
+Guttær
+For litt lengre ned
+Så får dere se
+For jeg regner med jeg skal røre ved hans hånd
+Guttær
+Jeg regner med jeg skal røre ved hans hånd
+Guttær
+Ja jeg regner med jeg skal røre ved hans hånd
+Guttær
+Og jeg legger inn et godt ord hvis jeg kan
+Kan vi møtes rundt bålet om kvelden
+Og dele sanger
+Varme ord
+Og eventyr
+Og jeg er bare en pilgrim på denne veien
+Guttær
+Den har aldri vært mitt hjem
+Ja jeg er bare en pilgrim på denne veien
+Guttær
+Jeg er bare en pilgrim på denne veien
+Guttær
+Jeg er bare en pilgrim på denne veien
+Guttær
+Og den har aldri vært mitt hjem
+Ja jeg er bare en pilgrim på denne veien
+Guttær
+Jeg er bare en pilgrim på denne veien
+Guttær
+Jeg er bare en pilgrim på denne veien
+Guttær
+Og denne veien guttær
+Og den har aldri vært mitt hjem
+Guttær` },
+  { title: "Full i dag", lyrics: `Full i dag
+og full i morgen
+sånn har livet blitt for meg,
+alle andre har hverandre,
+bare jeg er glad i meg.
+
+Vondt i hodet
+vondt i kroppen
+hva har fylla gjort med meg,
+jeg skal aldri svikte flaska,
+jeg skal aldri gifte meg.
+
+På min gravstein
+skal det skrives,
+skal det skrives på latin:
+“Under denne ligger rester
+av et jævla fyllesvin."` },
+  { title: "Etter ein rangel", lyrics: `I morgon vil eg byrja på eit nytt og betre liv,
+-trur eg.
+Eg skal aldri gå på fylla meir og skjera folk med kniv,
+-trur eg.
+Eg skal aldri skråla visar meir i laddevinsrus,
+men synge åndelege sanger i Zions bedehus,
+-trur eg.
+
+Alle kvinnfolk som eg møtar skal eg sky som bare fan,
+-trur eg.
+Og gå vyrdeleg forbi dei som ein nybakt kappelan,
+-trur eg.
+Eg skal sitte som ein munk i ein misjonskone-ring,
+og drikka kaffe medan drøset går om andelege ting,
+-trur eg.
+
+Det skal ingen meir få sjå meg når det lir til høgste natt,
+-trur eg,
+koma ruslande på heimveg utan stivety og hatt,
+-trur eg.
+Eg skal legga meg når grisen går til kvile i sitt bol,
+og stå opp når hanen flakser og gjel i morgonsol,
+-trur eg.
+
+Ja, i morgon skal eg byrja på den gode veg som sagt,
+-trur eg.
+Taka striden upp mot kjøtet og den heile develsmakt,
+-trur eg.
+Men i dag lyt det få vera, for eg er so spøkje tyrst
+at eg må ha eit ølkrus til å leska meg på fyrst,
+-trur eg.` },
+  { title: "Norges Skaal", lyrics: `For Norge, Kjæmpers Fødeland,
+Vi denne Skaal vil tømme,
+Og naar vi først faae Blod paa Tand,
+Vi sødt om Frihed drømme;
+Dog vaagne vi vel op engang
+Og bryde Lænker, Baand og Tvang;
+For Norge, Kjæmpers Fødeland,
+Vi denne Skaal udtømme!
+
+En Skaal for Dig, min kjække Ven,
+Og for de norske Piger!
+Og har Du en, saa Skaal for den!
+Og Skam faae den, som sviger!
+Og Skam faae den, som elsker Tvang
+Og hader Piger, Viin og Sang!
+En Skaal for Dig min kjække Ven,
+Og for de norske Piger!` },
 ];
 const collection = [];
 
