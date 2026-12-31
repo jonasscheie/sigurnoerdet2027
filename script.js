@@ -37,7 +37,7 @@ function launchWelcomeFireworks() {
     overlay.append(burst);
   });
 
-  window.setTimeout(() => overlay.remove(), 2300);
+  window.setTimeout(() => overlay.remove(), 3300);
 }
 
 songForm.addEventListener("submit", (event) => {
