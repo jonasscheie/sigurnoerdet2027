@@ -505,7 +505,7 @@ const questions = [
     answers: [
       { label: "“Det er tid for karaoke! Im the dancing queen!”", person: "Simi" },
       { label: "Nellieburet er perfekt for kamel blå", person: "Dr. 180 Camel Mør" },
-      { label: "Samme for meg bare det er 97 damer der", person: "Amøn" },
+      { label: "Samme for meg bare det er 97-damer der", person: "Amøn" },
     ],
   },
   {
@@ -513,7 +513,7 @@ const questions = [
     answers: [
       { label: "Ikke faen om vi skal ut. Klokka er 02:59:99.", person: "Brennlinbrødra" },
       { label: "Over? Nå starter moroa. Halvmaraton i motbakke", person: "Pokemagnus" },
-      { label: "Det er vors hos Ove!", person: "Olvizz" },
+      { label: "Det er nach hos Ove!", person: "Olvizz" },
     ],
   },
 ];
