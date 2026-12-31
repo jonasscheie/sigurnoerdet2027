@@ -168,7 +168,30 @@ Hva skal vi gjøre med dem? (x2)
 Jo dem skal vi lære, jo dem skal vi lære,
 jo dem skal vi lære Å SKYTE MED KANON!`,
   },
-  { title: "Det er meg det samme", lyrics: "" },
+  { title: "Det er meg det samme", lyrics: `Det er meg det samme hvor jeg havner når jeg dør
+Det er meg det samme hvor jeg havner når jeg dør
+For jeg har venner begge steder som vil motta meg med heder
+Det er meg det samme hvor jeg havner når jeg dør
+
+Det er'kke sikkert vi får brennevin når vi dør
+Det er'kke sikkert vi får brennevin når vi dør
+Så la oss derfor drikke drammen nu i aften vi er sammen
+Det er'kke sikkert vi får brennevin når vi dør
+
+Minst ett vertshus må der lukkes når jeg dør
+Minst ett vertshus må der lukkes når jeg dør
+Jeg har slitt og jeg har slevet for å få det hele gjevet
+Minst ett vertshus må der lukkes når jeg dør
+
+Der blir ingen prestetaler når jeg dør
+Der blir ingen prestetaler når jeg dør
+Jeg skal minnes ved et beger som en gammel skjørtejeger
+Der blir ingen prestetaler når jeg dør
+
+Jeg vil spille med sankt Peter når jeg dør
+Jeg vil spille med sankt Peter når jeg dør
+Og hvis jeg spiller som jeg pleier, kan jeg loppen for en bayer
+Jeg vil spille med sankt Peter når jeg dør` },
   { title: "Himmelseng", lyrics: "" },
   { title: "Guttær", lyrics: "" },
   { title: "Full i dag", lyrics: "" },
