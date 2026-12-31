@@ -193,27 +193,19 @@ h2 { margin-bottom: 16px; font-size: clamp(45px, 6vw, 76px); }
 .songbook-note h3 { margin: 34px 0 12px; font: 600 30px/.95 var(--display); letter-spacing: -.06em; }
 .songbook-note p { max-width: 220px; color: #65524f; font-size: 12px; line-height: 1.6; }
 .note-scribble { position: absolute; right: 25px; bottom: 23px; color: #cc6178; font-size: 25px; }
-.song-form { display: grid; grid-template-columns: 1fr; }
-.song-form label { margin: 0 0 7px; font: 10px var(--mono); text-transform: uppercase; letter-spacing: .06em; }
-.song-form input, .song-form textarea {
-  width: 100%;
-  margin-bottom: 19px;
-  padding: 13px 14px;
-  border: 1px solid var(--line);
-  border-radius: 0;
-  background: rgba(255,255,255,.55);
-  color: var(--ink);
-  font-size: 13px;
-}
-.song-form textarea { resize: vertical; line-height: 1.6; }
-.song-form input::placeholder, .song-form textarea::placeholder { color: #979087; }
-.song-form .button { justify-self: start; }
-.song-list { margin-top: 22px; display: grid; gap: 12px; }
+.song-list { display: grid; gap: 10px; }
 .empty-state { margin: 0; padding: 17px; border: 1px dashed rgba(37,35,31,.25); color: #777067; font-size: 12px; }
 .empty-state span { margin-left: 5px; color: #dd607c; }
-.song-entry { padding: 17px; background: #f4ecdc; border-left: 3px solid var(--pink); }
-.song-entry h3 { margin: 0 0 8px; font: 600 17px var(--display); }
-.song-entry p { margin: 0; white-space: pre-wrap; font-size: 12px; line-height: 1.6; }
+.song-tile { overflow: hidden; border: 1px solid rgba(37,35,31,.45); background: rgba(255,248,235,.78); box-shadow: 3px 3px 0 rgba(37,35,31,.18); }
+.song-tile:nth-child(3n + 2) { background: #f6c6d1; }
+.song-tile:nth-child(3n) { background: #d7ed9f; }
+.song-tile summary { min-height: 56px; padding: 16px 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; cursor: pointer; list-style: none; font: 600 16px var(--display); }
+.song-tile summary::-webkit-details-marker { display: none; }
+.song-tile summary::after { content: "+"; font: 20px var(--mono); }
+.song-tile[open] summary::after { content: "−"; }
+.song-tile summary:focus-visible { outline: 3px solid #347da1; outline-offset: -3px; }
+.song-lyrics { margin: 0; padding: 0 18px 18px; white-space: pre-wrap; font-size: 13px; line-height: 1.7; }
+.song-lyrics-pending { color: #6b625b; font-style: italic; }
 .pack-section { overflow: hidden; background: linear-gradient(135deg, var(--yellow), var(--orange)); }
 .section-heading-centered { margin: 0 auto; text-align: center; }
 .section-heading-centered > p:last-child { margin-right: auto; margin-left: auto; }

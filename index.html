@@ -48,26 +48,17 @@
         <div class="section-heading">
           <p class="eyebrow">01 / made for singing too loud</p>
           <h2>The <span class="underline underline-pink">songbook</span></h2>
-          <p>A home for the songs that mean something to us. Add your own lyrics below.</p>
+          <p>A collection of songs picked for the night. Open a title to read its lyrics.</p>
         </div>
         <div class="songbook-layout">
           <div class="songbook-note">
             <span class="note-icon" aria-hidden="true">♫</span>
             <h3>Our songs,<br>our words.</h3>
-            <p>Start a little archive of originals, inside jokes, and songs you want to keep close.</p>
+            <p>Pick a song, open it up, and sing along when the words are ready.</p>
             <span class="note-scribble" aria-hidden="true">♪ ♫ ♪</span>
           </div>
           <div class="songbook-content">
-            <form id="song-form" class="song-form">
-              <label for="song-title">Song title</label>
-              <input id="song-title" name="title" type="text" maxlength="80" placeholder="Give it a name..." required>
-              <label for="song-lyrics">Lyrics</label>
-              <textarea id="song-lyrics" name="lyrics" rows="5" placeholder="Write or paste lyrics you have permission to share..." required></textarea>
-              <button class="button button-pink" type="submit">Add to the songbook <span aria-hidden="true">＋</span></button>
-            </form>
-            <div id="song-list" class="song-list" aria-live="polite">
-              <p class="empty-state">Your first song goes here. The mic is yours. <span aria-hidden="true">♪</span></p>
-            </div>
+            <div id="song-list" class="song-list" aria-label="Songs"></div>
           </div>
         </div>
       </section>

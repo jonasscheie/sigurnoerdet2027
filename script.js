@@ -1,7 +1,16 @@
-const songs = [];
+const songs = [
+  { title: "Kråkevisa", lyrics: "" },
+  { title: "Ola Tveiten", lyrics: "" },
+  { title: "Artilleri", lyrics: "" },
+  { title: "Det er meg det samme", lyrics: "" },
+  { title: "Himmelseng", lyrics: "" },
+  { title: "Guttær", lyrics: "" },
+  { title: "Full i dag", lyrics: "" },
+  { title: "Etter ein rangel", lyrics: "" },
+  { title: "Norges Skaal", lyrics: "" },
+];
 const collection = [];
 
-const songForm = document.querySelector("#song-form");
 const songList = document.querySelector("#song-list");
 const packResult = document.querySelector("#pack-result");
 const collectionElement = document.querySelector("#collection");
@@ -40,40 +49,18 @@ function launchWelcomeFireworks() {
   window.setTimeout(() => overlay.remove(), 3300);
 }
 
-songForm.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const formData = new FormData(songForm);
-  const song = {
-    title: formData.get("title").trim(),
-    lyrics: formData.get("lyrics").trim(),
-  };
-  if (!song.title || !song.lyrics) return;
-
-  songs.unshift(song);
-  renderSongs();
-  songForm.reset();
-  songForm.querySelector("input").focus();
-});
-
 function renderSongs() {
   songList.replaceChildren();
-  if (songs.length === 0) {
-    const empty = document.createElement("p");
-    empty.className = "empty-state";
-    empty.innerHTML = 'Your first song goes here. The mic is yours. <span aria-hidden="true">♪</span>';
-    songList.append(empty);
-    return;
-  }
-
   songs.forEach(({ title, lyrics }) => {
-    const entry = document.createElement("article");
-    const heading = document.createElement("h3");
+    const tile = document.createElement("details");
+    const heading = document.createElement("summary");
     const words = document.createElement("p");
-    entry.className = "song-entry";
+    tile.className = "song-tile";
     heading.textContent = title;
-    words.textContent = lyrics;
-    entry.append(heading, words);
-    songList.append(entry);
+    words.className = lyrics ? "song-lyrics" : "song-lyrics song-lyrics-pending";
+    words.textContent = lyrics || "Lyrics coming soon.";
+    tile.append(heading, words);
+    songList.append(tile);
   });
 }
 
@@ -226,4 +213,5 @@ document.querySelector("#quiz-restart").addEventListener("click", () => {
 });
 
 renderQuestion();
+renderSongs();
 launchWelcomeFireworks();
