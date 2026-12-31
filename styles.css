@@ -224,6 +224,21 @@ h2 { margin-bottom: 16px; font-size: clamp(45px, 6vw, 76px); }
   background: repeating-linear-gradient(135deg, #ed7891 0 12px, #f8a6a9 12px 23px);
   box-shadow: 10px 12px 0 var(--ink);
   transform: rotate(-5deg);
+  color: var(--ink);
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+  appearance: none;
+  transition: box-shadow .18s ease, filter .18s ease;
+}
+.pack:hover:not(:disabled) { box-shadow: 12px 14px 0 var(--ink); filter: brightness(1.04); }
+.pack:focus-visible { outline: 3px solid #347da1; outline-offset: 7px; }
+.pack:disabled { cursor: wait; }
+.pack.is-shaking { animation: pack-shake .55s ease-in-out; }
+@keyframes pack-shake {
+  0%, 100% { transform: rotate(-5deg) translateX(0); }
+  15%, 45%, 75% { transform: rotate(-9deg) translateX(-6px); }
+  30%, 60%, 90% { transform: rotate(-1deg) translateX(6px); }
 }
 .pack::before { position: absolute; top: 7px; right: 7px; left: 7px; height: 4px; content: ""; border-top: 2px dashed var(--ink); }
 .pack-seal {
@@ -246,6 +261,9 @@ h2 { margin-bottom: 16px; font-size: clamp(45px, 6vw, 76px); }
 .pack-heart { right: 22%; bottom: 27px; color: #ed6680; transform: rotate(14deg); }
 .pack-action { display: grid; justify-items: center; gap: 13px; }
 .pack-result { min-height: 22px; margin: 0; font: 12px var(--mono); text-align: center; }
+@media (prefers-reduced-motion: reduce) {
+  .pack.is-shaking { animation: none; }
+}
 .collection-wrap { max-width: 850px; margin: 55px auto 0; }
 .collection-wrap h3 { margin-bottom: 15px; font: 600 15px var(--display); }
 .collection-wrap h3 span { color: #665a31; font: 11px var(--mono); }

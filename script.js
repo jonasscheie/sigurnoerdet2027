@@ -370,6 +370,7 @@ const collection = [];
 
 const songList = document.querySelector("#song-list");
 const packResult = document.querySelector("#pack-result");
+const packButton = document.querySelector("#open-pack");
 const collectionElement = document.querySelector("#collection");
 const collectionCount = document.querySelector("#collection-count");
 
@@ -432,11 +433,20 @@ const cards = [
   { name: "The Legendary Couch", rarity: "legendary", line: "The best plans always end up right here." },
 ];
 
-document.querySelector("#open-pack").addEventListener("click", () => {
+packButton.addEventListener("click", () => {
   const card = cards[Math.floor(Math.random() * cards.length)];
-  collection.unshift(card);
-  renderCollection();
-  packResult.textContent = `You pulled ${card.name}! ${card.line}`;
+  const revealDelay = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 550;
+  packButton.disabled = true;
+  packButton.classList.add("is-shaking");
+  packResult.textContent = "Rister pakken...";
+
+  window.setTimeout(() => {
+    packButton.classList.remove("is-shaking");
+    packButton.disabled = false;
+    collection.unshift(card);
+    renderCollection();
+    packResult.textContent = `You pulled ${card.name}! ${card.line}`;
+  }, revealDelay);
 });
 
 function renderCollection() {
