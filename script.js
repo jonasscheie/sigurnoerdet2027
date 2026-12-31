@@ -422,15 +422,23 @@ function renderSongs() {
   });
 }
 
+
 const cards = [
-  { name: "Pocket-Sized Sunshine", rarity: "common", line: "A tiny boost of good vibes for your day." },
-  { name: "The Snack Captain", rarity: "common", line: "Always prepared. Probably has snacks." },
-  { name: "Certified Yap Star", rarity: "common", line: "Has a story for every possible occasion." },
-  { name: "Lucky Socks", rarity: "uncommon", line: "For when the universe needs a gentle nudge." },
-  { name: "Friendship Bracelet", rarity: "uncommon", line: "A little reminder that your people are right here." },
-  { name: "Golden Hour", rarity: "rare", line: "Somehow makes every hangout feel like a movie." },
-  { name: "The Group Chat Legend", rarity: "rare", line: "One message away from making everybody laugh." },
-  { name: "The Legendary Couch", rarity: "legendary", line: "The best plans always end up right here." },
+  { name: "Øltørstbilletter", rarity: "common", line: "Detta hadde du vel fra før!?." },
+  { name: "19 år gammel studentmæbe", rarity: "common", line: "To av gutta har det allerede. Nå er det din tur." },
+  { name: "Løiten Linie", rarity: "common", line: "Fyll opp ditt lille glass. Rare hvis du er Simen" },
+  { name: "Nissan Al Gaib", rarity: "uncommon", line: "Overlevde fra Norge til Tyrkia. Og tilbake igjen!" },
+  { name: "Russepresident", rarity: "uncommon", line: "Vi liker å kose oss og feste litt da" },
+  { name: "IBS-diagnose", rarity: "rare", line: "Etter årevis på ramma har du endelig fått medisin." },
+  { name: "Innleggssåler", rarity: "uncommon", line: "Nå kan du bli like lang som Høyvind." },
+  { name: "20 camel blå", rarity: "common", line: "Alt du trenger når det er tomt for øl" },
+  { name: "Spritzburet", rarity: "rare", line: "Et sted der menn, tid og rom går opp i en høyere enhet" },
+  { name: "Oreo Gollum", rarity: "rare", line: "Som ringen endret Smeagol, endrer Oreokjeks Tassen" },
+  { name: "CE8UAP", rarity: "uncommon", line: "Coach Engs 8-ukers absprogram. RIP." },
+  { name: "LIS på Levanger", rarity: "common", line: "Velkommen til Levanger. Her har vi ingenting." },
+  { name: "Tippingabaddie", rarity: "legendary", line: "En baddie som kan gi deg 7+1 hver uke" },
+  { name: "1l Baileys", rarity: "uncommon", line: "Skapt for å deles i 76. Drukket alene siden da" },
+  { name: "Rulling med 97", rarity: "legendary", line: "Her kan ALT skje." },
 ];
 
 packButton.addEventListener("click", () => {
