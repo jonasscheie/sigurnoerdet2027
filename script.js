@@ -7,6 +7,39 @@ const packResult = document.querySelector("#pack-result");
 const collectionElement = document.querySelector("#collection");
 const collectionCount = document.querySelector("#collection-count");
 
+function launchWelcomeFireworks() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (sessionStorage.getItem("clubhouse-welcomed")) return;
+  sessionStorage.setItem("clubhouse-welcomed", "true");
+
+  const overlay = document.querySelector("#fireworks");
+  const colors = ["#ff477e", "#ffd747", "#63d3e8", "#a98aff", "#c9ef70"];
+  const positions = [[17, 26], [43, 18], [73, 28], [30, 66], [82, 69]];
+
+  positions.forEach(([x, y], burstIndex) => {
+    const burst = document.createElement("div");
+    burst.className = "firework-burst";
+    burst.style.left = `${x}%`;
+    burst.style.top = `${y}%`;
+    burst.style.setProperty("--burst-delay", `${burstIndex * 130}ms`);
+
+    for (let particleIndex = 0; particleIndex < 18; particleIndex += 1) {
+      const particle = document.createElement("span");
+      const angle = (360 / 18) * particleIndex + Math.random() * 8;
+      const distance = 80 + Math.random() * 75;
+      particle.className = "firework-particle";
+      particle.style.setProperty("--angle", `${angle}deg`);
+      particle.style.setProperty("--distance", `${distance}px`);
+      particle.style.setProperty("--spark-color", colors[(burstIndex + particleIndex) % colors.length]);
+      burst.append(particle);
+    }
+
+    overlay.append(burst);
+  });
+
+  window.setTimeout(() => overlay.remove(), 2300);
+}
+
 songForm.addEventListener("submit", (event) => {
   event.preventDefault();
   const formData = new FormData(songForm);
@@ -193,3 +226,4 @@ document.querySelector("#quiz-restart").addEventListener("click", () => {
 });
 
 renderQuestion();
+launchWelcomeFireworks();
