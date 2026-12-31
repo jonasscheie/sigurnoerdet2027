@@ -473,47 +473,47 @@ function renderCollection() {
 }
 
 const friends = {
-  "Olve": "The calm in the chaos. You keep the crew grounded and always know how to make a plan work.",
-  "Amøn": "The spontaneous spark. You turn an ordinary hangout into a story everybody retells.",
-  "Dr. 180 Camel Mør": "The plot twist specialist. Nobody knows what you'll do next, and that's the fun part.",
-  "Simi": "The unofficial group therapist. You notice when someone's quiet and always show up.",
-  "Høyvind": "The big-idea person. You bring the bold plans and somehow get everyone on board.",
-  "Brennlinbrødra": "The comedy duo energy. You keep the jokes rolling and the group chat alive.",
-  "Pokemagnus": "The passionate collector. You have a favorite for everything and love sharing your latest obsession.",
-  "Tassen": "The loyal sidekick (in the best way). You're up for anything when your favorite people are there.",
+  "Olvizz": "Du lager våpen og snuser. Det er deilig. Far din er mollegende med svære piller og hytteplass til alle.",
+  "Amøn": "Du har vondt i magen, høl i huet og kontroll på alle i Marvel. Du slår til på alle gode tilbud.",
+  "Dr. 180 Camel Mør": "Legg deg horisontalt, ta deg to kamel blå og sett diagnose på gjengen tvert. Nettsida her hadde vært bedre om du laga den.",
+  "Simi": "Du vokter grensen med et haukeblikk fra froskeperspektiv.",
+  "Høyvind": "Lengst, kjekkest og best hår. Når du en sjelden gang slippes løs på markedet jobbes det knallhardt fra alle parter.",
+  "Brennlinbrødra": "Sist inn og sist ut. Du skal ha verdi for inngangspenga når du kommer to timer for sent på vært vors.",
+  "Pokemagnus": "Du sørger for at det er nok pokekort til alle. Aura seeker og Demon Hunters kommer først til deg",
+  "Tassen": "Skal du være skalla og utrent gjelder det å penger og svær kuk. Du har ingen av delene.",
 };
 
 const questions = [
   {
-    prompt: "The group chat says “what are we doing tonight?” You...",
+    prompt: "Du kjeder deg i jula og vil lage no sprell.” Du...",
     answers: [
-      { label: "Make a plan before the chat goes quiet.", person: "Olve" },
-      { label: "Suggest something nobody's tried before.", person: "Amøn" },
-      { label: "Reply with a meme and see what happens.", person: "Brennlinbrødra" },
+      { label: "har familie, dame og leilighet i byen. Null stress", person: "Høyvind" },
+      { label: "Ser Endgame 4, Infinity ultrawar og Captain Doomsday på repeat", person: "Amøn" },
+      { label: "Sitter hele dagen og lager nettside, før det blir vors med GAS sin sprit", person: "Tassen" },
     ],
   },
   {
-    prompt: "At a party, where would we find you?",
+    prompt: "Det er vors på kontoret til Greigil. Når dukker du opp?",
     answers: [
-      { label: "Making sure everyone's having a good time.", person: "Simi" },
-      { label: "Telling a story that gets bigger every minute.", person: "Dr. 180 Camel Mør" },
-      { label: "Showing someone your newest favorite thing.", person: "Pokemagnus" },
+      { label: "Smakfullt 15-30 min etter start", person: "Tassen" },
+      { label: "Tidlig! Må ha hele sofaen til en 180.", person: "Dr. 180 Camel Mør" },
+      { label: "Vorset starter når jeg kommer. Til stående applaus.", person: "Brennlinbrødra" },
     ],
   },
   {
-    prompt: "Your friend says “I have a wild idea.” You say...",
+    prompt: "Taxien har ankommet byen. Hvor skal dere?",
     answers: [
-      { label: "“I'm in. Let's make it happen.”", person: "Høyvind" },
-      { label: "“Sure, as long as we're going together.”", person: "Tassen" },
-      { label: "“Wait, first let me make sure we have snacks.”", person: "Olve" },
+      { label: "“Det er tid for karaoke! Im the dancing queen!”", person: "Simi" },
+      { label: "Nellieburet er perfekt for kamel blå", person: "Dr. 180 Camel Mør" },
+      { label: "Samme for meg bare det er 97 damer der", person: "Amøn" },
     ],
   },
   {
-    prompt: "Pick your essential group-hangout skill:",
+    prompt: "Kvelden er over. Hva nå?",
     answers: [
-      { label: "Keeping the laughs coming.", person: "Brennlinbrødra" },
-      { label: "Making sure nobody gets left out.", person: "Simi" },
-      { label: "Turning a small plan into an adventure.", person: "Amøn" },
+      { label: "Ikke faen om vi skal ut. Klokka er 02:59:99.", person: "Brennlinbrødra" },
+      { label: "Over? Nå starter moroa. Halvmaraton i motbakke", person: "Pokemagnus" },
+      { label: "Det er vors hos Ove!", person: "Olvizz" },
     ],
   },
 ];
