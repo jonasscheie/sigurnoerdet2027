@@ -86,7 +86,56 @@ Hei fara, kan nytta so
 Han er'kje verd ei kråke å få
 Hei fara, faltu riltu raltu ra`,
   },
-  { title: "Ola Tveiten", lyrics: "" },
+  {
+    title: "Ola Tveiten",
+    lyrics: `Eg heiter Ola Tveiten og eg er ain arbeidsmann
+Eg eig ein traktor og meg sjøl og gjer så godt eg kan
+Og bjørnen ligg i sitt vinterhi men det gjer ikkje eg
+For i heile vinter har eg vore med å rydda veg
+
+Og vegen blei fin og brei og slett -suddelida suddelidei!
+Den finaste eg har sett -suddelida suddelidei!
+Nei det va ingen krøttesti
+Om ikkje han ligg der i evi tid
+Så skal eg eta opp lua mi -suddelida suddelidei!
+Trallalalalala fyll opp mitt tomme krus!
+
+Og eg har vel lempa pukkstein og eg har vel lempa grus
+Og eg har vel lengta heim ein gong tel kjærring og tel hus
+Og eg har vel budd på brakke i vekesvis i trekk
+Og eg har vel banna om kvelden å ønska meg ti mil vekk
+
+Og dagen va lang og han va svart -suddelida suddelidei!
+Arbeidet va tungt å hardt -suddelida suddelidei!
+Spørr du meg ska du få svar
+Det va arbeid for ein kar
+Ifra oktober til januar -suddelida suddelidei!
+Trallalalalala fyll opp mitt tomme krus!
+
+Og snart ska vegen åpnast med mange store ord
+Så får vi sjå ein kakse som kan klippa av ei snor
+Og narren står å smiler vi har sett det så ofte før
+Og held sin takketale for den stolte kontraktør
+
+Så ropar dei alle høgt hurra -suddelida suddelidei!
+Får billete sitt i blad -suddelida suddelidei!
+Men du finn nokk ikkje oss
+Bland alle dei fine folke foss
+Nei du kan be dei dra tel moss -suddelida suddelidei!
+Trallalalalala fyll opp mitt tomme krus
+
+Og når du sit i bilen din ein skinnande sommardag
+Så send ein vennleg tanke til eit trufast arbeidslag
+Som har jobba seg fram etter vegen flir foldige tunge mil
+For at du ska få trø på ein gasspedal å kjøre kvar helst du vil
+
+Mens vi rydda vegen bit for bit -suddelida suddelidei!
+Kvar meter av kost og slit -suddelida suddelidei
+Men vegen skal du ha
+Og om ikkje du tykkjer han er bra
+Lykt til helvete kan du dra -suddelida suddelidei!
+Trallalalalala fyll opp mitt tomme krus`,
+  },
   { title: "Artilleri", lyrics: "" },
   { title: "Det er meg det samme", lyrics: "" },
   { title: "Himmelseng", lyrics: "" },
