@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff6e8">
+    <title>The Friend Group Clubhouse</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="The Friend Group Clubhouse home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>the clubhouse</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#songbook">Songbook</a>
+        <a href="#packs">Pack opening</a>
+        <a href="#quiz">Group quiz</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✷</span> A little corner of the internet</p>
+          <h1>Welcome to<br>the <span>clubhouse.</span></h1>
+          <p class="hero-intro">Songs to remember, mystery packs to crack, and one very important question: which one of us are you?</p>
+          <a class="button button-dark" href="#songbook">Come on in <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="Illustration of colorful stars and a record" role="img">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="sunburst">✳</div>
+          <div class="record"><span></span></div>
+          <span class="sticker sticker-left">good<br>times!</span>
+          <span class="sticker sticker-right">est.<br>always</span>
+          <span class="spark spark-one">✦</span>
+          <span class="spark spark-two">✳</span>
+        </div>
+        <div class="hero-foot"><span>SCROLL TO EXPLORE</span><span>✦ ✦ ✦</span></div>
+      </section>
+
+      <section class="section songbook-section" id="songbook">
+        <div class="section-heading">
+          <p class="eyebrow">01 / made for singing too loud</p>
+          <h2>The <span class="underline underline-pink">songbook</span></h2>
+          <p>A home for the songs that mean something to us. Add your own lyrics below.</p>
+        </div>
+        <div class="songbook-layout">
+          <div class="songbook-note">
+            <span class="note-icon" aria-hidden="true">♫</span>
+            <h3>Our songs,<br>our words.</h3>
+            <p>Start a little archive of originals, inside jokes, and songs you want to keep close.</p>
+            <span class="note-scribble" aria-hidden="true">♪ ♫ ♪</span>
+          </div>
+          <div class="songbook-content">
+            <form id="song-form" class="song-form">
+              <label for="song-title">Song title</label>
+              <input id="song-title" name="title" type="text" maxlength="80" placeholder="Give it a name..." required>
+              <label for="song-lyrics">Lyrics</label>
+              <textarea id="song-lyrics" name="lyrics" rows="5" placeholder="Write or paste lyrics you have permission to share..." required></textarea>
+              <button class="button button-pink" type="submit">Add to the songbook <span aria-hidden="true">＋</span></button>
+            </form>
+            <div id="song-list" class="song-list" aria-live="polite">
+              <p class="empty-state">Your first song goes here. The mic is yours. <span aria-hidden="true">♪</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pack-section" id="packs">
+        <div class="section-heading section-heading-centered">
+          <p class="eyebrow">02 / the element of surprise</p>
+          <h2>Rip a <span class="underline underline-yellow">mystery pack</span></h2>
+          <p>One click, one mystery. What little treasure did you get?</p>
+        </div>
+        <div class="pack-stage">
+          <div class="pack-decoration pack-star" aria-hidden="true">✦</div>
+          <div class="pack-decoration pack-flower" aria-hidden="true">✿</div>
+          <div class="pack" aria-hidden="true">
+            <div class="pack-seal">???</div>
+            <div class="pack-scribble">LUCKY<br>YOU!</div>
+            <div class="pack-bottom">CLUBHOUSE<br>COLLECTIBLES</div>
+          </div>
+          <div class="pack-decoration pack-doodle" aria-hidden="true">✳</div>
+          <div class="pack-decoration pack-heart" aria-hidden="true">♥</div>
+        </div>
+        <div class="pack-action">
+          <button id="open-pack" class="button button-dark" type="button">Open a pack <span aria-hidden="true">✦</span></button>
+          <p id="pack-result" class="pack-result" aria-live="polite">A surprise is waiting inside.</p>
+        </div>
+        <div class="collection-wrap">
+          <h3>Your collection <span id="collection-count">(0)</span></h3>
+          <div id="collection" class="collection" aria-live="polite">
+            <p class="empty-state">Your pulls will show up here.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section quiz-section" id="quiz">
+        <div class="quiz-intro">
+          <p class="eyebrow">03 / be honest now</p>
+          <h2>Who are you<br>in <span class="underline underline-blue">the group?</span></h2>
+          <p>Four quick questions. Three choices each. Find your clubhouse alter ego.</p>
+          <div class="quiz-decoration" aria-hidden="true">✷</div>
+        </div>
+        <div class="quiz-card">
+          <div class="quiz-progress">
+            <span id="question-count">Question 1 of 4</span>
+            <div class="progress-track"><span id="progress-bar"></span></div>
+          </div>
+          <form id="quiz-form">
+            <fieldset>
+              <legend id="question-text"></legend>
+              <div id="answer-options" class="answer-options"></div>
+            </fieldset>
+            <button id="quiz-next" class="button button-dark" type="submit">Next question <span aria-hidden="true">→</span></button>
+          </form>
+          <div id="quiz-result" class="quiz-result" aria-live="polite" hidden>
+            <p class="eyebrow">YOUR CLUBHOUSE ALTER EGO</p>
+            <h3 id="result-name"></h3>
+            <p id="result-description"></p>
+            <button id="quiz-restart" class="button button-pink" type="button">Try again <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">✦</span><span>the clubhouse</span></a>
+      <p>Made of good friends and questionable decisions.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
