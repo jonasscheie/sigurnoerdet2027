@@ -21,7 +21,7 @@ function launchWelcomeFireworks() {
     burst.className = "firework-burst";
     burst.style.left = `${x}%`;
     burst.style.top = `${y}%`;
-    burst.style.setProperty("--burst-delay", `${burstIndex * 130}ms`);
+    burst.style.setProperty("--burst-delay", `${burstIndex * 500}ms`);
 
     for (let particleIndex = 0; particleIndex < 18; particleIndex += 1) {
       const particle = document.createElement("span");
